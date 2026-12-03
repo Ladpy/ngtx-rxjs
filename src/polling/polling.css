@@ -1,0 +1,18 @@
+.messages { max-width: 640px; }
+.messages-table { width: 100%; border-collapse: collapse; }
+
+.message td {
+  border-top: 1px solid #333;
+  border-bottom: 1px solid #333;
+  padding: 18px 20px;
+  white-space: nowrap;
+}
+
+.message td:first-child { border-left: 1px solid #333; }
+.message td:last-child { border-right: 1px solid #333; text-align: right; }
+.message { animation: appear 0.6s ease; }
+
+@keyframes appear {
+  from { background: #fffbd0; }
+  to { background: transparent; }
+}
